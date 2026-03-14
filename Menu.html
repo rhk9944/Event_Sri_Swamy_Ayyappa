@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catering Menu</title>
+
+<style>
+
+body{
+font-family:Arial, sans-serif;
+margin:0;
+background:#f4f4f4;
+}
+
+/* HEADER */
+
+header{
+text-align:center;
+padding:40px;
+background:#222;
+color:white;
+}
+
+/* FILTER BUTTONS */
+
+.filter-buttons{
+text-align:center;
+margin:30px;
+}
+
+.filter-buttons button{
+padding:10px 20px;
+margin:5px;
+border:none;
+background:#333;
+color:white;
+cursor:pointer;
+border-radius:5px;
+}
+
+.filter-buttons button:hover{
+background:#ff9800;
+}
+
+/* PACKAGE SECTION */
+
+.package-container{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+padding:20px;
+}
+
+.package-card{
+background:white;
+width:320px;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 4px 12px rgba(0,0,0,0.2);
+transition:0.4s;
+animation:fadeIn 1s;
+}
+
+.package-card:hover{
+transform:translateY(-10px);
+}
+
+.package-card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.package-content{
+padding:20px;
+}
+
+.package-content h2{
+text-align:center;
+}
+
+/* PACKAGE COLORS */
+
+.silver{
+border-top:6px solid silver;
+}
+
+.gold{
+border-top:6px solid gold;
+}
+
+.platinum{
+border-top:6px solid #6c7a89;
+}
+
+/* MENU LIST */
+
+.menu-list{
+margin-top:10px;
+}
+
+.menu-list li{
+margin:6px 0;
+}
+
+/* PRICING */
+
+.price{
+font-size:20px;
+font-weight:bold;
+text-align:center;
+margin:10px 0;
+color:#ff5722;
+}
+
+/* DOWNLOAD BUTTON */
+
+.download{
+text-align:center;
+margin:40px;
+}
+
+.download a{
+padding:12px 25px;
+background:#007bff;
+color:white;
+text-decoration:none;
+border-radius:6px;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px)}
+to{opacity:1; transform:translateY(0)}
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.package-container{
+flex-direction:column;
+align-items:center;
+}
+
+}
+
+</style>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<!-- Logo -->
+<div class="logo">
+<img src="./Gallery/logo.png" alt="Logo">
+</div>
+
+<!-- Mobile Menu Icon -->
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+<!-- Menu -->
+
+<ul class="nav-links" id="menu">
+
+<li><a href="./Index.html">Home</a></li>
+
+<li class="dropdown">
+<a href="./Services.html">Services ▾</a>
+
+<ul class="dropdown-menu">
+<li><a href="./Catering.html">Catering</a></li>
+<li><a href="./Decoration.html">Decoration</a></li>
+<li><a href="./FruitChat.html">Fruitchat</a></li>
+<li><a href="./Ice-Cream.html">Ice-Cream</a></li>
+<li><a href="./Mock-Tail.html">Mocktail</a></li>
+<li><a href="./Bar_counter.html">Bar-Counter</a></li>
+</ul>
+
+</li>
+
+<li><a href="./Aboutus.html">About Us</a></li>
+
+<li class="dropdown">
+<a href="./Menu.html">Menu ▾</a>
+
+<ul class="dropdown-menu">
+<li><a href="./Menu.html">Veg Menu</a></li>
+<li><a href="./Menu.html">Non-Veg Menu</a></li>
+<li><a href=".Menu.html">Silver Package</a></li>
+<li><a href="./Menu.html">Gold Package</a></li>
+<li><a href="./Menu.html">Platinum Package</a></li>
+</ul>
+
+</li>
+
+<li><a href="./ContactUS.html">Contact Us</a></li>
+
+<li><a href="tel:9848639936" class="call-btn">Call Me</a></li>
+
+</ul>
+
+</nav>
+<header>
+<h1>Catering Menu Packages</h1>
+</header>
+
+<!-- FILTER BUTTONS -->
+
+<div class="filter-buttons">
+<button onclick="filterMenu('all')">All</button>
+<button onclick="filterMenu('veg')">Veg</button>
+<button onclick="filterMenu('nonveg')">Non-Veg</button>
+</div>
+
+
+<div class="package-container">
+
+<!-- SILVER -->
+
+<div class="package-card silver">
+
+<img src="silver-menu.jpg">
+
+<div class="package-content">
+
+<h2>Silver Package</h2>
+
+<div class="price">₹299 / Plate</div>
+
+<h3>Veg</h3>
+<ul class="menu-list veg">
+<li>Veg Biryani</li>
+<li>Paneer Curry</li>
+<li>Dal Tadka</li>
+<li>Chapati</li>
+<li>Sweet</li>
+</ul>
+
+<h3>Non-Veg</h3>
+<ul class="menu-list nonveg">
+<li>Chicken Curry</li>
+<li>Chicken Biryani</li>
+<li>Egg Masala</li>
+</ul>
+
+</div>
+</div>
+
+
+<!-- GOLD -->
+
+<div class="package-card gold">
+
+<img src="gold-menu.jpg">
+
+<div class="package-content">
+
+<h2>Gold Package</h2>
+
+<div class="price">₹499 / Plate</div>
+
+<h3>Veg</h3>
+<ul class="menu-list veg">
+<li>Paneer Butter Masala</li>
+<li>Veg Biryani</li>
+<li>Gobi Manchurian</li>
+<li>Butter Naan</li>
+<li>2 Desserts</li>
+</ul>
+
+<h3>Non-Veg</h3>
+<ul class="menu-list nonveg">
+<li>Chicken Biryani</li>
+<li>Mutton Curry</li>
+<li>Fish Fry</li>
+</ul>
+
+</div>
+</div>
+
+
+<!-- PLATINUM -->
+
+<div class="package-card platinum">
+
+<img src="platinum-menu.jpg">
+
+<div class="package-content">
+
+<h2>Platinum Package</h2>
+
+<div class="price">₹799 / Plate</div>
+
+<h3>Veg</h3>
+<ul class="menu-list veg">
+<li>Paneer Tikka</li>
+<li>Kaju Curry</li>
+<li>Veg Biryani</li>
+<li>Butter Naan</li>
+<li>3 Desserts</li>
+</ul>
+
+<h3>Non-Veg</h3>
+<ul class="menu-list nonveg">
+<li>Mutton Biryani</li>
+<li>Chicken 65</li>
+<li>Prawn Curry</li>
+<li>Fish Fry</li>
+</ul>
+
+</div>
+</div>
+
+</div>
+
+
+<!-- DOWNLOAD PDF -->
+
+<div class="download">
+<a href="./Ayyappa Caatering Menu.pdf" download>Download Full Menu PDF</a>
+</div>
+
+<div class="whatsapp-float">
+<a href="https://wa.me/919848639936" target="_blank">
+<img src="./Gallery/whats_app.png" alt="WhatsApp Icon" style="width:50px; height:50px;">
+</div>
+
+<footer class="footer">
+
+<div class="footer-container">
+
+<!-- Company Info -->
+
+<div class="footer-box">
+
+<h3>Sri Swamy Ayyappa Caterers</h3>
+
+<p>
+We provide professional catering, decoration and event
+services for weddings, parties and corporate events.
+</p>
+
+</div>
+
+
+<!-- Quick Links -->
+
+<div class="footer-box">
+
+<h3>Quick Links</h3>
+
+<ul>
+<li><a href="./Index.html">Home</a></li>
+<li><a href="./Services.html">Services</a></li>
+<li><a href="./Menu.html">Menu</a></li>
+<li><a href="./ContactUS.html">Contact</a></li>
+</ul>
+
+</div>
+
+
+<!-- Social Media -->
+
+<div class="footer-box">
+
+<h3>Follow Us</h3>
+
+<div class="social-icons">
+
+<a href="#">🌐</a>
+<a href="#">📘</a>
+
+</div>
+
+</div>
+
+
+<!-- Google Map -->
+
+<div class="footer-box">
+
+<h3>Our Location</h3>
+
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3805.135394294547!2d78.5830106750374!3d17.50104908340561!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb9d6da0a04073%3A0x293ac15936e2c550!2sSri%20Swamy%20Ayyappa%20Caterers!5e0!3m2!1sen!2sin!4v1772717478675!5m2!1sen!2sin" width="150" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+</div>
+
+</div>
+
+
+<div class="footer-bottom">
+
+<p>© 2026 Home Services | All Rights Reserved</p>
+
+</div>
+<script>
+
+/* FILTER FUNCTION */
+
+function filterMenu(type){
+
+let veg = document.querySelectorAll(".veg");
+let nonveg = document.querySelectorAll(".nonveg");
+
+if(type==="veg"){
+
+veg.forEach(v=>v.style.display="block");
+nonveg.forEach(n=>n.style.display="none");
+
+}
+
+else if(type==="nonveg"){
+
+veg.forEach(v=>v.style.display="none");
+nonveg.forEach(n=>n.style.display="block");
+
+}
+
+else{
+
+veg.forEach(v=>v.style.display="block");
+nonveg.forEach(n=>n.style.display="block");
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

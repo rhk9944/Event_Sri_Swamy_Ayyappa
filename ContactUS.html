@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f9f9f9;
+}
+
+.contact-section{
+display:flex;
+justify-content:center;
+align-items:flex-start;
+gap:40px;
+padding:60px 10%;
+}
+
+.contact-left{
+flex:1;
+background:white;
+padding:40px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+border-radius:10px;
+}
+
+.contact-right{
+flex:1;
+background:white;
+padding:40px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+border-radius:10px;
+}
+
+h2{
+margin-bottom:20px;
+color:#b8860b;
+}
+
+.contact-info p{
+margin:10px 0;
+font-size:16px;
+}
+
+.contact-form input,
+.contact-form textarea{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:5px;
+font-size:15px;
+}
+
+.contact-form button{
+background:linear-gradient(45deg,#caa85d,#e6c77c);
+border:none;
+padding:12px 25px;
+font-size:16px;
+color:white;
+cursor:pointer;
+border-radius:5px;
+transition:0.3s;
+}
+
+.contact-form button:hover{
+background:#b89645;
+}
+
+iframe{
+width:100%;
+height:250px;
+border:0;
+margin-top:20px;
+border-radius:10px;
+}
+
+@media(max-width:900px){
+
+.contact-section{
+flex-direction:column;
+}
+
+}
+
+body{
+font-family: Arial;
+background:#f5f5f5;
+}
+
+.booking-container{
+width:500px;
+margin:60px auto;
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+h2{
+text-align:center;
+color:#caa85d;
+margin-bottom:25px;
+}
+
+input,select,textarea{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+width:100%;
+padding:12px;
+background:linear-gradient(45deg,#caa85d,#e6c77c);
+border:none;
+color:white;
+font-size:16px;
+cursor:pointer;
+border-radius:5px;
+}
+
+button:hover{
+background:#b89645;
+}
+    </style>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<!-- Logo -->
+<div class="logo">
+<img src="./Gallery/logo.png" alt="Logo">
+</div>
+
+<!-- Mobile Menu Icon -->
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+<!-- Menu -->
+
+<ul class="nav-links" id="menu">
+
+<li><a href="./Index.html">Home</a></li>
+
+<li class="dropdown">
+<a href="./Services.html">Services ▾</a>
+
+<ul class="dropdown-menu">
+<li><a href="./Catering.html">Catering</a></li>
+<li><a href="./Decoration.html">Decoration</a></li>
+<li><a href="./FruitChat.html">Fruitchat</a></li>
+<li><a href="./Ice-Cream.html">Ice-Cream</a></li>
+<li><a href="./Mock-Tail.html">Mocktail</a></li>
+<li><a href="./Bar_counter.html">Bar-Counter</a></li>
+</ul>
+
+</li>
+
+<li><a href="./Aboutus.html">About Us</a></li>
+
+<li class="dropdown">
+<a href="./Menu.html">Menu ▾</a>
+
+<ul class="dropdown-menu">
+<li><a href="./Menu.html">Veg Menu</a></li>
+<li><a href="./Menu.html">Non-Veg Menu</a></li>
+<li><a href=".Menu.html">Silver Package</a></li>
+<li><a href="./Menu.html">Gold Package</a></li>
+<li><a href="./Menu.html">Platinum Package</a></li>
+</ul>
+
+</li>
+
+<li><a href="./ContactUS.html">Contact Us</a></li>
+
+<li><a href="tel:9848639936" class="call-btn">Call Me</a></li>
+
+</ul>
+
+</nav>
+<div>
+    <section class="contact-section">
+
+<!-- LEFT SIDE -->
+<div class="contact-left">
+
+<h2>Our Catering Office</h2>
+
+<div class="contact-info">
+
+<p><b>Business Name:</b> Sri Swamy Ayyappa Catering Services</p>
+<p><b>Address:</b> Hyderabad, Telangana, India</p>
+<p><b>Phone:</b> +91 9848639936</p>
+<p><b>Email:</b> Ayyappacaterers98@email.com</p>
+<p><b>Working Hours:</b> 9:00 AM – 9:00 PM</p>
+
+</div>
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3805.135394294547!2d78.5830106750374!3d17.50104908340561!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb9d6da0a04073%3A0x293ac15936e2c550!2sSri%20Swamy%20Ayyappa%20Caterers!5e0!3m2!1sen!2sin!4v1772717478675!5m2!1sen!2sin" width="250" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+
+<!-- RIGHT SIDE -->
+<div class="contact-right">
+
+<h2>Send Us Message</h2>
+
+<form class="contact-form" action="./sendemail.php" method="POST">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="email" name="email" placeholder="Your Email" required>
+
+<input type="tel" name="phone" placeholder="Phone Number" required>
+
+<textarea name="message" rows="5" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</section>
+<div>
+    <div class="booking-container">
+
+<h2>Catering Event Booking</h2>
+
+<form action="./boolingmail.php" method="POST">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="email" name="email" placeholder="Your Email" required>
+
+<input type="tel" name="phone" placeholder="Phone Number" required>
+
+<label>Event Date</label>
+<input type="date" name="event_date" required>
+
+<label>Number of Guests</label>
+<input type="number" name="guests" required>
+
+<label>Food Type</label>
+<select name="food">
+<option>Veg</option>
+<option>Non-Veg</option>
+<option>Both</option>
+</select>
+
+<textarea name="message" placeholder="Event Details"></textarea>
+
+<button type="submit">Book Catering</button>
+
+</form>
+
+</div>
+</div>
+</div>
+    <div class="whatsapp-float">
+<a href="https://wa.me/919848639936" target="_blank">
+<img src="./Gallery/whats_app.png" alt="WhatsApp Icon" style="width:50px; height:50px;">
+</div>
+<footer class="footer">
+
+<div class="footer-container">
+
+<!-- Company Info -->
+
+<div class="footer-box">
+
+<h3>Sri Swamy Ayyappa Caterers</h3>
+
+<p>
+We provide professional catering, decoration and event
+services for weddings, parties and corporate events.
+</p>
+
+</div>
+
+
+<!-- Quick Links -->
+
+<div class="footer-box">
+
+<h3>Quick Links</h3>
+
+<ul>
+<li><a href="./Index.html">Home</a></li>
+<li><a href="./Services.html">Services</a></li>
+<li><a href="./Menu.html">Menu</a></li>
+<li><a href="./ContactUS.html">Contact</a></li>
+</ul>
+
+</div>
+
+
+<!-- Social Media -->
+
+<div class="footer-box">
+
+<h3>Follow Us</h3>
+
+<div class="social-icons">
+
+<a href="#">🌐</a>
+<a href="#">📘</a>
+
+</div>
+
+</div>
+
+
+<!-- Google Map -->
+
+<div class="footer-box">
+
+<h3>Our Location</h3>
+
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3805.135394294547!2d78.5830106750374!3d17.50104908340561!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb9d6da0a04073%3A0x293ac15936e2c550!2sSri%20Swamy%20Ayyappa%20Caterers!5e0!3m2!1sen!2sin!4v1772717478675!5m2!1sen!2sin" width="150" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+</div>
+
+</div>
+
+
+<div class="footer-bottom">
+
+<p>© 2026 Home Services | All Rights Reserved</p>
+
+</div>
+</body>
+</html>
