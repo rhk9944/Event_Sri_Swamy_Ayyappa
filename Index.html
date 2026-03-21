@@ -4,6 +4,314 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <style>
+        *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#111;
+padding:15px 40px;
+}
+
+.navbar ul li a:hover{
+background:#555;
+}
+/* Logo */
+
+.logo img{
+height:45px;
+}
+
+/* Menu */
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:25px;
+align-items:center;
+}
+
+
+/* Links */
+
+.nav-links a{
+text-decoration:none;
+color:white;
+font-size:16px;
+transition:0.3s;
+}
+
+.nav-links a:hover{
+color:#FFD700;
+}
+
+/* Call Button */
+
+.call-btn{
+background:#FFD700;
+color:#000 !important;
+padding:8px 15px;
+border-radius:5px;
+font-weight:bold;
+}
+
+/* Dropdown */
+
+.dropdown{
+position:relative;
+}
+
+.dropdown-menu{
+display:none;
+position:absolute;
+top:100%;
+left:0;
+background:#444;
+list-style:none;
+padding:0;
+margin:0;
+min-width:200px;
+}
+.dropdown-menu li{
+border-bottom:1px solid #333;
+}
+
+.dropdown-menu li a{
+display:block;
+padding:10px;
+color:white;
+}
+
+.dropdown-menu li{
+width:100%;
+}
+
+.dropdown-menu li a{
+padding:12px 15px;
+display:block;
+}
+
+/* Show submenu on hover */
+
+.dropdown:hover .dropdown-menu{
+display:block;
+}
+
+/* Mobile */
+
+.menu-toggle{
+display:none;
+font-size:26px;
+color:white;
+cursor:pointer;
+}
+
+@media(max-width:768px){
+
+.nav-links{
+position:absolute;
+top:70px;
+right:0;
+background:#111;
+width:100%;
+flex-direction:column;
+text-align:center;
+display:none;
+padding:20px 0;
+}
+
+.nav-links.show{
+display:flex;
+}
+
+.dropdown-menu{
+position:static;
+}
+
+.menu-toggle{
+display:block;
+}
+
+}
+
+
+@media(max-width:768px){
+
+.nav-links{
+flex-direction:column;
+gap:10px;
+}
+
+.services-container{
+flex-direction:column;
+align-items:center;
+}
+
+.service-card{
+width:90%;
+margin-bottom:20px;
+}
+
+.gallery-container{
+grid-template-columns:1fr;
+}
+
+.testimonial-container{
+flex-direction:column;
+}
+
+.testimonial{
+width:90%;
+margin:auto;
+}
+
+}
+.booking{
+padding:60px;
+background:#f4f4f4;
+text-align:center;
+}
+
+#bookingForm{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+#bookingForm input,
+#bookingForm select,
+#bookingForm textarea{
+padding:12px;
+border:1px solid #ccc;
+border-radius:5px;
+font-size:14px;
+}
+
+#bookingForm button{
+background:#007bff;
+color:white;
+border:none;
+padding:12px;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+}
+
+#bookingForm button:hover{
+background:#0056b3;
+}
+
+#successMsg{
+color:green;
+margin-top:10px;
+}
+.footer{
+background:#222;
+color:white;
+padding:40px 10%;
+}
+
+.footer-container{
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+gap:30px;
+}
+
+.footer-box{
+width:220px;
+}
+
+.footer-box h3{
+margin-bottom:15px;
+}
+
+.footer-box ul{
+list-style:none;
+padding:0;
+}
+
+.footer-box ul li{
+margin-bottom:10px;
+}
+
+.footer-box ul li a{
+color:white;
+text-decoration:none;
+}
+
+.footer-box ul li a:hover{
+color:#25D366;
+}
+
+/* Social Icons */
+
+.social-icons a{
+font-size:22px;
+margin-right:10px;
+text-decoration:none;
+color:white;
+}
+
+.social-icons a:hover{
+color:#25D366;
+}
+
+/* Bottom */
+
+.footer-bottom{
+text-align:center;
+margin-top:30px;
+border-top:1px solid #444;
+padding-top:15px;
+}
+
+
+/* MOBILE FIX */
+
+@media (max-width:768px){
+
+.footer-container{
+flex-direction:column;
+align-items:center;
+text-align:center;
+}
+
+.footer-box{
+width:100%;
+max-width:300px;
+}
+
+.social-icons{
+margin-top:10px;
+}
+
+}   .whatsapp-float{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:#e1b382;
+font-size:30px;
+width:60px;
+height:60px;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+text-decoration:none;
+z-index:1000;
+}
         /* SLIDER */
 .gallery{
 padding:60px 10%;
@@ -191,55 +499,84 @@ color:e1b382;
 text-decoration:none;
 border-radius:5px;
 }
-.testimonials{
-background:#e1b382;
-padding:50px;
-text-align:center;
+.testimonial-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.testimonials {
+  background: #e1b382;
+  padding: 50px 20px;
+  text-align: center;
 }
 
-.testimonial-container{
-display:flex;
-justify-content:space-around;
-gap:20px;
-margin-top:30px;
+.testimonial-container {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  margin-top: 30px;
+  flex-wrap: wrap; /* IMPORTANT */
 }
 
-.testimonial{
-background:white;
-padding:20px;
-width:30%;
-border-radius:8px;
-box-shadow:0 3px 10px rgba(0,0,0,0.1);
+.testimonial {
+  background: white;
+  padding: 20px;
+  width: 30%;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
 }
 
-.testimonial p{
-font-style:italic;
-}
-.gallery{
-padding:50px;
-text-align:center;
+.testimonial p {
+  font-style: italic;
 }
 
-.gallery h2{
-margin-bottom:30px;
+/* 🔥 Mobile Fix */
+@media (max-width: 768px) {
+  .testimonial-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .testimonial {
+    width: 90%; /* full width on mobile */
+  }
+}
+.gallery-container img {
+  width: 100%;
+  height: auto; /* ✅ FIX */
+  object-fit: cover;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+.gallery-container img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: 0.3s;
 }
 
-.gallery-container{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:20px;
+/* 🔥 Mobile Fix */
+@media (max-width: 768px) {
+  .gallery-container {
+    grid-template-columns: repeat(1, 1fr); /* 1 column */
+  }
+
+  .gallery-container img {
+    height: 200px; /* smaller height */
+  }
+}
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
 }
 
-.gallery-container img{
-width:100%;
-height:300px;
-object-fit:cover;
-border-radius:8px;
-transition:0.3s;
-}
-
-.gallery-container img:hover{
-transform:scale(1.05);
+.gallery-container img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
 }
 
 .slider{
@@ -289,7 +626,7 @@ z-index:1000;
 
 <ul class="nav-links" id="menu">
 
-<li><a href="./Index.html">Home</a></li>
+<li><a href="./index.html">Home</a></li>
 
 <li class="dropdown">
 <a href="./Services.html">Services ▾</a>
@@ -581,7 +918,7 @@ services for weddings, parties and corporate events.
 <h3>Quick Links</h3>
 
 <ul>
-<li><a href="./Index.html">Home</a></li>
+<li><a href="./index.html">Home</a></li>
 <li><a href="./Services.html">Services</a></li>
 <li><a href="./Menu.html">Menu</a></li>
 <li><a href="./ContactUS.html">Contact</a></li>
